@@ -1,0 +1,8 @@
+Linux-6.18.57-x86_64-with-glibc2.41 | Python 3.13.5 | median of 3
+uniform n=  500 brute=0.011985s hash=0.000831s speedup=14.43x checks=124,750/2,040
+uniform n= 1000 brute=0.047223s hash=0.001756s speedup=26.90x checks=499,500/4,280
+uniform n= 2000 brute=0.188399s hash=0.005908s speedup=31.89x checks=1,999,000/8,822
+uniform n= 5000 brute=1.197858s hash=0.011413s speedup=104.96x checks=12,497,500/22,287
+uniform n=10000 brute=5.219596s hash=0.025900s speedup=201.53x checks=49,995,000/44,795
+dense   n=  500 brute=0.049222s hash=0.031996s speedup=1.54x checks=124,750/124,750
+dense   n= 1000 brute=0.261396s hash=0.185523s speedup=1.41x checks=499,500/499,500

@@ -1,0 +1,15 @@
+test_boundary (test_collision.CollisionTests.test_boundary) ... ok
+test_dense (test_collision.CollisionTests.test_dense) ... ok
+test_diagonal (test_collision.CollisionTests.test_diagonal) ... ok
+test_duplicates (test_collision.CollisionTests.test_duplicates) ... ok
+test_empty (test_collision.CollisionTests.test_empty) ... ok
+test_exact_radius (test_collision.CollisionTests.test_exact_radius) ... ok
+test_invalid_radius (test_collision.CollisionTests.test_invalid_radius) ... ok
+test_negative (test_collision.CollisionTests.test_negative) ... ok
+test_random (test_collision.CollisionTests.test_random) ... ok
+test_single (test_collision.CollisionTests.test_single) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.020s
+
+OK
